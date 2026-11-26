@@ -1,0 +1,10 @@
+[tools]
+aws-cli = { version = "latest", symlink_bins = "true" }
+gh = "latest"
+node = "24"
+python = "3.14"
+usage = "latest"
+uv = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = []
