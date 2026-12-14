@@ -8,7 +8,7 @@ if status is-interactive
 
 end
 
-# mise activate fish | source
+mise activate fish | source
 fish_add_path ~/.local/share/mise/shims
 if command -q npm
     set -l mbx_fish "$(npm root -g)/@mapbox/mbxcli/bin/mbx.fish"
